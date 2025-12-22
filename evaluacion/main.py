@@ -459,7 +459,7 @@ if __name__ == "__main__":
         password=os.getenv("ORACLE_PASSWORD"),
         dsn=os.getenv("ORACLE_DSN")
     )
-    db.create_all_tables()
+        #db.create_all_tables()
     run_cli()
 
 
